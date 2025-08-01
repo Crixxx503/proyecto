@@ -1,0 +1,236 @@
+* { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background-image: url(../img/fondo1.png);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .book {
+      width: 320px;
+      height: 460px;
+      perspective: 1500px;
+      position: relative;
+    }
+    .page {
+      width: 150%;
+      height: 140%;
+      background: white;
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform-origin: left;
+      transform-style: preserve-3d;
+      transition: transform 1s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      padding: 20px;
+      border-radius: 0px;
+      overflow: auto;
+    }
+    .page-content {
+      font-size: 17px;
+      line-height: 1.5;
+      height: 100%;
+    }
+    .page.flipped { transform: rotateY(-180deg); z-index: 0 !important; }
+
+    .page:nth-child(1) { z-index: 11; }
+    .page:nth-child(2) { z-index: 10; }
+    .page:nth-child(3) { z-index: 9; }
+    .page:nth-child(4) { z-index: 8; }
+    .page:nth-child(5) { z-index: 7; }
+    .page:nth-child(6) { z-index: 6; }
+    .page:nth-child(7) { z-index: 5; }
+    .page:nth-child(8) { z-index: 4; }
+    .page:nth-child(9) { z-index: 3; }
+    .page:nth-child(10) { z-index: 2; }
+    .page:nth-child(11) { z-index: 1; }
+
+    .controls {
+      margin-top: 200px;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 0 10px;
+      border: none;
+      background-color: #f57c00;
+      color: white;
+      border-radius: 60px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #00e6c7; }
+    h2 { font-size: 1.4em; color: #000000; margin-top: 0; }
+
+    img.cover {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    img.foto {
+      width: 60%;
+      height: 100px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin: 10px auto 15px;
+      display: block;
+    }
+
+    img.song-cover {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 400px;
+      resize: none;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    audio { width: 100%; margin-top: 10px; }
+    .song-title { font-weight: bold; margin-top: 10px; }
+    .gallery img {
+      width: 50%;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+    .Foto-bien{
+    width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    img{
+    width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .Foto-cool{
+         width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .Imagen-centrada{
+          width: 95%;
+      height: auto;
+      text-align: center;
+      border-radius: 2px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+     img.foto-persona {
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin: 10px auto 15px;
+      display: block;
+    }
+    .Galeria-2{
+          width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .Recuerdo-especial{
+          width: 50%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+
+            .btn button {
+      background-color: #b340ff;
+      border: none;
+      color: rgb(0, 0, 0);
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-size: 1em;
+      cursor: pointer;
+      font-family: 'Montserrat', sans-serif;
+      transition: background 0.3s ease;
+    }
+
+    .btn button:hover {
+      background-color: #00ffff;
+    }
+
+        .btn-grad {
+    background-image: linear-gradient(to right, #ff6ec4 0%, #7873f5 100%);
+    border-radius: 30px;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: sans-serif;
+    transition: transform 0.2s;
+    display: inline-block;
+  }
+
+
+  h2{
+    text-align: center;
+  }
+
+
+  /* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 700px) {
+  .book {
+    width: 95vw;
+    height: 85vh;
+  }
+
+  .page-content {
+    font-size: 0.95rem;
+  }
+
+  .Recuerdo-especial {
+    max-width: 80%;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  textarea {
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .book {
+    width: 100%;
+    height: 100%;
+  }
+
+  .page {
+    padding: 10px;
+  }
+
+  button, .btn-grad {
+    font-size: 0.9em;
+    padding: 8px 16px;
+  }
+
+  textarea {
+    height: 150px;
+  }
+}
+
+
+
+
